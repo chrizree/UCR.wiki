@@ -126,6 +126,67 @@ That's about it when it comes to operating system and settings. It's of course p
 
 Now let's head over to the hardware stuff...
 
-The first thing is to find a USB charger that can fit the Omega inside its original casing. In addition to that it should be easy to open the case without damaging it too much, i.e. if screws are used, then it's an advantage for sure. It's especially an advantage when using the Omega2+ and wanting to get easy access to the SD card attached to the Omega.
+The first thing is to find a USB charger that can fit the Omega inside its original casing. In addition to that it should be easy to open the case without damaging it too much, i.e. if screws are used, then it's an advantage for sure. It's especially an advantage when using the Omega2+ and wanting to get easy access to the SD card attached to the Omega. The charger pictured below was used for this project.
+
+![01](https://user-images.githubusercontent.com/67806507/95686385-c7b39a80-0bfd-11eb-9e2d-4f812bedc69f.JPG)
+
+This particular charger has two USB ports. Not mandatory at all, but a nice feature.
+
+![02](https://user-images.githubusercontent.com/67806507/95686417-05182800-0bfe-11eb-95cd-d0ddb10096a6.JPG)
+
+When the charger has been opened, it looks like this. The headers for the USB ports are highlighted in red.
+
+![03](https://user-images.githubusercontent.com/67806507/95686419-077a8200-0bfe-11eb-896e-a289ab73a17d.JPG)
+
+Make sure that the Omega fits inside the lid of the charger. No problems here.
+
+![04](https://user-images.githubusercontent.com/67806507/95686420-09dcdc00-0bfe-11eb-8c0c-21397128c035.JPG)
+
+Now it's time to locate the pins for ground and 5 volts on the USB header. On each four pin header row, the ground pin is the leftmost pin of the four and the 5V is the rightmost. Use a multimeter to make sure the pins are correctly located.
+
+![05](https://user-images.githubusercontent.com/67806507/95686423-0c3f3600-0bfe-11eb-9896-585d9658ecc4.JPG)
+
+Now it's time to make the Omega a bit "smaller" by removing the pins/headers since they are not needed and just take up space.
+
+![06](https://user-images.githubusercontent.com/67806507/95686426-0f3a2680-0bfe-11eb-9a48-1b9d9d4011c5.JPG)
+
+Rather than trying to remove the header as a unit, it's easier to remove the plastics that supports the header pins and then use a solder iron and some pliers to remove them one by one.
+
+![07](https://user-images.githubusercontent.com/67806507/95686427-1103ea00-0bfe-11eb-9c68-c5a2bc294295.JPG)
+
+Since the Omega runs on 3.3 volts, the 5 volts that the USB charger supplies has to be stepped down to 3.3 volts. This can easily be done by using a 3.3V voltage regulator, most often named LD1117, LD1117V33 or just LD33V. The original regulator looks like the one at the bottom of the image below, for this project it was cut to take less space.
+
+![08](https://user-images.githubusercontent.com/67806507/95686455-3db80180-0bfe-11eb-94c4-9d816ccfc0bd.JPG)
+
+texttexttext
+
+![09](https://user-images.githubusercontent.com/67806507/95686458-3f81c500-0bfe-11eb-8d73-a5fe8b3b5fd5.JPG)
+
+texttexttext
+
+![10](https://user-images.githubusercontent.com/67806507/95686460-414b8880-0bfe-11eb-8bda-a57a2a7f831b.JPG)
+
+texttexttext
+
+![11](https://user-images.githubusercontent.com/67806507/95686463-43ade280-0bfe-11eb-9063-fea09c2ecc7c.JPG)
+
+texttexttext
+
+![12](https://user-images.githubusercontent.com/67806507/95686468-4577a600-0bfe-11eb-92f6-5e16c0354aee.JPG)
+
+texttexttext
+
+![13](https://user-images.githubusercontent.com/67806507/95686472-47416980-0bfe-11eb-8fed-f94310764e9d.JPG)
+
+texttexttext
+
+![14](https://user-images.githubusercontent.com/67806507/95686475-490b2d00-0bfe-11eb-93cf-ade4c6c1fa22.png)
+
+texttexttext
+
+![15](https://user-images.githubusercontent.com/67806507/95686476-4b6d8700-0bfe-11eb-8c99-bdaf73d6f8e0.png)
+
+texttexttext
 
 
+texttexttext
