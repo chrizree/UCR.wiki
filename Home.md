@@ -122,6 +122,10 @@ It is also perhaps a good thing to change the hostname of the Omega since it wil
 
 That's about it when it comes to operating system and settings. It's of course possible to tweak even further, but that's not mandatory for this project.
 
+## Hardware preparations
+
 Now let's head over to the hardware stuff...
 
-The first thing is to find a USB charger that can fit the Omega inside its original casing.
+The first thing is to find a USB charger that can fit the Omega inside its original casing. In addition to that it should be easy to open the case without damaging it too much, i.e. if screws are used, then it's an advantage for sure. It's especially an advantage when using the Omega2+ and wanting to get easy access to the SD card attached to the Omega.
+
+
