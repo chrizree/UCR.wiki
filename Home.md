@@ -154,39 +154,38 @@ Rather than trying to remove the header as a unit, it's easier to remove the pla
 
 ![07](https://user-images.githubusercontent.com/67806507/95686427-1103ea00-0bfe-11eb-9c68-c5a2bc294295.JPG)
 
-Since the Omega runs on 3.3 volts, the 5 volts that the USB charger supplies has to be stepped down to 3.3 volts. This can easily be done by using a 3.3V voltage regulator, most often named LD1117, LD1117V33 or just LD33V. The original regulator looks like the one at the bottom of the image below, for this project it was cut to take less space.
+Since the Omega runs on 3.3 volts, the 5 volts that the USB charger supplies has to be stepped down to 3.3 volts. This can easily be done by using a 3.3V voltage regulator, most often named LD1117, LD1117V33 or just LD33V. Some recommend using at least a 10µF capacitor on the input and output for stability. The original regulator looks like the one at the bottom of the image below, for this project it was cut to take less space.
 
 ![08](https://user-images.githubusercontent.com/67806507/95686455-3db80180-0bfe-11eb-94c4-9d816ccfc0bd.JPG)
 
-texttexttext
+The image below shows the regulator with soldered wires. The pinout for the regulator is easy to find. Onion has information on their web page about powering the Omega without any dock.
+https://docs.onion.io/omega2-docs/hardware-prep-no-dock.html#hardware-prep-no-dock
 
 ![09](https://user-images.githubusercontent.com/67806507/95686458-3f81c500-0bfe-11eb-8d73-a5fe8b3b5fd5.JPG)
 
-texttexttext
+Next step is to glue the regulator to the inside of the charger case.
 
 ![10](https://user-images.githubusercontent.com/67806507/95686460-414b8880-0bfe-11eb-8bda-a57a2a7f831b.JPG)
 
-texttexttext
+Now solder the red wire that goes to the Vin of the regulator and the black wire that goes to the Gnd pin of the regulator. Put some glue on the wires to avoid unnecessary strain on the solder points.
 
 ![11](https://user-images.githubusercontent.com/67806507/95686463-43ade280-0bfe-11eb-9063-fea09c2ecc7c.JPG)
 
-texttexttext
+The next picture shows when the two other wires has been soldered to 3.3V in and Gnd on the Omega. See the link above to the Onion web site for information about pin assignment of the Omega. Also put some shrink tube over the Omega to not get any short circuit. Make sure it's possible to access the SD card slot on the Omega though.
 
 ![12](https://user-images.githubusercontent.com/67806507/95686468-4577a600-0bfe-11eb-92f6-5e16c0354aee.JPG)
 
-texttexttext
+So, it's time to put the case together and see if the thing flies. No problems here...
 
 ![13](https://user-images.githubusercontent.com/67806507/95686472-47416980-0bfe-11eb-8fed-f94310764e9d.JPG)
 
-texttexttext
+Connecting to the AP of the Omega equipped USB charger from an Android phone.
 
 ![14](https://user-images.githubusercontent.com/67806507/95686475-490b2d00-0bfe-11eb-93cf-ade4c6c1fa22.png)
 
-texttexttext
+Also accessing the OpenWRT LuCI web interface from the phone. Just to verify it all.
 
 ![15](https://user-images.githubusercontent.com/67806507/95686476-4b6d8700-0bfe-11eb-8c99-bdaf73d6f8e0.png)
 
-texttexttext
 
-
-texttexttext
+OK, so that's all folks! Now it's just playtime ahead using all the tools and functionality that OpenWRT can give you :-)
