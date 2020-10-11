@@ -38,9 +38,9 @@ Put the firmware bin file on a FAT32 formatted USB flash drive
 
 Insert the Omega into the dock
 
-Insert the USB flash drive with the firmware bin file into the Type A USB port of the Omega2 dock
+Insert the USB flash drive with the firmware bin file into the Type A USB port of the Omega dock
 
-Connect the Omega to the PC with the USB cable and power it on (if the dock power switch next to the Micro USB port is in its ON position, the Onion will boot automatically)
+Connect the Omega to the PC with the USB cable and power it on (if the dock power switch next to the Micro USB port is in its ON position, the Omega will boot automatically)
 
 Create a serial connection from the PC to the Omega (the device name might differ), you should be greeted with the OnionOS banner and a prompt. You might need to press the enter key on your PC keyboard in order to get to the command line prompt.
 
