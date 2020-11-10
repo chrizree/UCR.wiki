@@ -12,7 +12,7 @@ So... in order to catch up with the development of OpenWRT, it's advisable to us
 The Omega2 is also supported, btw
 https://openwrt.org/toh/hwdata/onion/onion_omega2
 
-So, here it comes... **YOU ARE DOING THIS ON YOUR OWN RISK!** :-) It might brick your precious Omega2+, I have spoken...
+So, here it comes... **YOU ARE DOING THIS AT YOUR OWN RISK!** :-) It might brick your precious Omega2+, I have spoken...
 
 You will need:
 - a PC capable of running a serial console (such as "screen" for Linux)
